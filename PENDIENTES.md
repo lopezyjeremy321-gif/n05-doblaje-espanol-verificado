@@ -1,7 +1,7 @@
 # PENDIENTES · N5 (lo que necesita a Jeremy)
 
-- [ ] **Aprobar precios** (por minuto, mínimo de 3 min, paquete −10 %, urgente +30 %, gigs de Fiverr). Son inferencia.
-- [ ] Crear los productos en Creem y el producto «muestra gratis de 1 minuto» en Whop (ya existe la tienda); pasar los enlaces.
+- [x] **Aprobar precios** (por minuto, mínimo de 3 min, paquete −10 %, urgente +30 %, gigs de Fiverr). Son inferencia. — **Aprobado por delegación 2026-12-02** (Jeremy delegó la aprobación en el chat el 2026-12-02 («sé tú el juez»)); revisar tras el primer cliente real.
+- [x] Crear los productos en Creem y el producto «muestra gratis de 1 minuto» en Whop (ya existe la tienda); pasar los enlaces. — **Hecho 2026-12-02**: 3 productos en Creem (modo live), botones en la sección «Contratar / Buy» de la página (`negocio/creem-links.json`). Falta solo la muestra gratis en Whop.
 - [ ] Revisar los términos y el consentimiento de voz con un abogado.
 - [ ] Comprobar la guía de YouTube con su propio canal (la interfaz de Studio cambia) y añadir capturas si hace falta.
 - [ ] Aprobar los borradores de prospección y elegir 10 canales con autodoblaje activo para las muestras privadas. Nada se envía sin su OK.

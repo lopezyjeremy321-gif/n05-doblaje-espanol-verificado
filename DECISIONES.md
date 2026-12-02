@@ -11,3 +11,16 @@
 | 2026-12-02 | El pedido abre un correo (mailto) con el presupuesto; el pago va por enlace de Creem cuando Jeremy confirme. | No hay backend ni cuenta de pago configurada; la CSP tiene `form-action 'none'`. |
 | 2026-12-02 | Guía de YouTube redactada sin capturas y con aviso de que la interfaz cambia y de que la función puede no estar activa en el canal. | No puedo comprobar la interfaz actual de YouTube Studio desde aquí sin una cuenta; mejor un aviso honesto que una captura vieja. |
 | 2026-12-02 | Fuentes: Unbounded 700, Onest 400/700, Azeret Mono 400 (OFL-1.1, Fontsource 5.3 vía jsDelivr). | Combinación no usada en otros proyectos; permiso de descargas abiertas (2026-12-02). |
+
+## 2026-12-02 · Precios aprobados y Creem
+
+- **Precios aprobados por delegación**: Jeremy delegó la aprobación en el chat el 2026-12-02 («sé tú el juez»). Se aprueban los precios ya publicados; se revisan tras el primer cliente real con horas medidas.
+- Productos creados en Creem (merchant of record, tienda Jeiperd, modo live, categoría fiscal «Digital goods or service»). Solo productos de precio fijo; lo que es «desde» o a medida sigue por presupuesto.
+- La página muestra una sección «Contratar / Buy» generada por `scripts/creem.py` a partir de `negocio/creem-links.json`.
+
+| Producto | Precio | Enlace de pago |
+|---|---|---|
+| Spanish subtitles · 10-minute video | US$50 | https://www.creem.io/payment/prod_kUljplf3XzpxLBnu4LD3Z |
+| Spanish AI voice, reviewed · 10-minute video | US$120 | https://www.creem.io/payment/prod_30VuON2HOHykN1uxLTyJuC |
+| Spanish voice + timing + mix · 10-minute video | US$250 | https://www.creem.io/payment/prod_1cUn8eeL4aK5301o3WhRgm |
+

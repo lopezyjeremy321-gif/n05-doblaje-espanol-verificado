@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "Spanish subtitles · 10-minute video",
+    "precio": 50,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_kUljplf3XzpxLBnu4LD3Z"
+  },
+  {
+    "nombre": "Spanish AI voice, reviewed · 10-minute video",
+    "precio": 120,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_30VuON2HOHykN1uxLTyJuC"
+  },
+  {
+    "nombre": "Spanish voice + timing + mix · 10-minute video",
+    "precio": 250,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_1cUn8eeL4aK5301o3WhRgm"
+  }
+]
