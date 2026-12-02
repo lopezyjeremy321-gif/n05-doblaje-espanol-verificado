@@ -1,0 +1,11 @@
+# PENDIENTES · N5 (lo que necesita a Jeremy)
+
+- [ ] **Aprobar precios** (por minuto, mínimo de 3 min, paquete −10 %, urgente +30 %, gigs de Fiverr). Son inferencia.
+- [ ] Crear los productos en Creem y el producto «muestra gratis de 1 minuto» en Whop (ya existe la tienda); pasar los enlaces.
+- [ ] Revisar los términos y el consentimiento de voz con un abogado.
+- [ ] Comprobar la guía de YouTube con su propio canal (la interfaz de Studio cambia) y añadir capturas si hace falta.
+- [ ] Aprobar los borradores de prospección y elegir 10 canales con autodoblaje activo para las muestras privadas. Nada se envía sin su OK.
+- [ ] Medir el tiempo real de revisión en las primeras muestras y actualizar `MIN_TRABAJO` en `scripts/costo_interno.py`.
+- [ ] Publicar los textos de Upwork/Contra/Fiverr/Whop.
+- [ ] Separación de voz y fondo (Demucs) para videos con audio mezclado (pendiente desde PP5).
+- [ ] KPI a 60 días: 10 muestras, 5 conversaciones, 1 cliente pagado.

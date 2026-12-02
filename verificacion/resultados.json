@@ -1,0 +1,41 @@
+{
+ "fecha": "2026-12-02",
+ "comparador": {
+  "src": "ia-sin-revisar-es.mp4",
+  "segundo": 11.5,
+  "sonando": true,
+  "subtitulos": "showing",
+  "subtitulo_activo": "Supongamos que tienes una lista de códigos de producto en la columna A y los precios en la columna C.",
+  "pulsado": [
+   "ia-sin-revisar-es"
+  ],
+  "anuncio": "Suena la versión de IA sin revisar"
+ },
+ "presupuesto_caso": {
+  "pedido": "12 min, voz con mezcla, empresa, 4 videos/mes, urgente",
+  "pagina": "US$2.808",
+  "python": 2808.0
+ },
+ "axe_violaciones_total": 0,
+ "paginas_x_modos": 4,
+ "errores_js": 0,
+ "movil_sin_scroll_horizontal": true,
+ "pruebas": {
+  "ejecutadas": 7,
+  "ok": true,
+  "saltadas": 0
+ },
+ "criterios": {
+  "comparador_cambia_de_version": true,
+  "comparador_conserva_el_segundo": true,
+  "comparador_sigue_sonando": true,
+  "comparador_cambia_subtitulos": true,
+  "presupuesto_igual_que_python": true,
+  "ondas_3x122_barras": true,
+  "guias_y_medios_servidos": true,
+  "axe_0": true,
+  "movil_ok": true,
+  "sin_errores_js": true,
+  "pruebas_ok": true
+ }
+}

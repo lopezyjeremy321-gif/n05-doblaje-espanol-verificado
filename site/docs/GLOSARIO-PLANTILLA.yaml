@@ -1,0 +1,14 @@
+# Glosario del cliente (EN → ES). Lo rellena el cliente; Jeremy añade cada corrección para el siguiente video.
+# Client glossary (EN → ES). The client fills it in; Jeremy adds every correction for the next video.
+cliente: "[nombre del canal o empresa]"
+variante: latam          # latam | espana
+tono: tu                 # tu | usted
+no_traducir:             # marcas, productos, nombres propios / brands, products, names
+  - "Spreadsheet Shortcuts"
+terminos:                # inglés: español
+  XLOOKUP: BUSCARX
+  VLOOKUP: BUSCARV
+  "#N/A": "#N/D"
+pronunciacion:           # solo cambia lo que dice la voz; los subtítulos conservan lo aprobado
+  BUSCARX: "buscar equis"
+notas: "[ejemplo: decir «hoja de cálculo», nunca «planilla»]"

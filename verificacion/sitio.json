@@ -1,0 +1,46 @@
+{
+ "axe": {
+  "/spanish-dubbing/ light": [],
+  "/es/doblaje/ light": [],
+  "/spanish-dubbing/ dark": [],
+  "/es/doblaje/ dark": []
+ },
+ "movil_sin_scroll_horizontal /spanish-dubbing/": true,
+ "movil_sin_scroll_horizontal /es/doblaje/": true,
+ "comparador": {
+  "src": "ia-sin-revisar-es.mp4",
+  "segundo": 11.5,
+  "sonando": true,
+  "subtitulos": "showing",
+  "subtitulo_activo": "Supongamos que tienes una lista de códigos de producto en la columna A y los precios en la columna C.",
+  "pulsado": [
+   "ia-sin-revisar-es"
+  ],
+  "anuncio": "Suena la versión de IA sin revisar"
+ },
+ "presupuesto": {
+  "total": "US$2.808",
+  "detalle": "12 min × US$50/min × 4 video(s). Descuento por paquete: −US$240. Urgente: +US$648.",
+  "esperado": {
+   "minutos_facturados": 12,
+   "por_minuto": 50,
+   "videos": 4,
+   "bruto": 2400,
+   "descuento": 240.0,
+   "recargo_urgente": 648.0,
+   "total": 2808.0
+  }
+ },
+ "archivos": {
+  "/docs/GUIA-YOUTUBE.md": true,
+  "/docs/TERMINOS.md": true,
+  "/docs/CONSENTIMIENTO-VOZ.md": true,
+  "/docs/GLOSARIO-PLANTILLA.yaml": true,
+  "/media/revisado-es.mp4": true,
+  "/media/ia-sin-revisar-es.vtt": true,
+  "/media/original-en.vtt": true
+ },
+ "barras_de_onda": 366,
+ "errores_js": [],
+ "axe_total": 0
+}

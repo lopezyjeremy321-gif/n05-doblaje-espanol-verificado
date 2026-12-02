@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://n05-doblaje-espanol-verificado.vercel.app/sitemap.xml
