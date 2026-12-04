@@ -1,0 +1,18 @@
+{
+  "/": [
+    {"q": "How much does it cost to dub a 10-minute YouTube video from English to Spanish?", "a": "For creators, reviewed voice with timing fit and a -14 LUFS mix is US$25 per finished minute, so US$250 for 10 minutes. Reviewed AI voice alone is US$12 per minute, and native-reviewed Spanish subtitles are US$5 per minute."},
+    {"q": "How long does Spanish dubbing take for a 20-minute course video?", "a": "Standard delivery is 5 business days for up to 20 minutes. Urgent delivery in 48 hours costs 30% more."},
+    {"q": "How much does Spanish dubbing cost for a SaaS product demo or company training video?", "a": "Company and SaaS rates per finished minute are US$15 for native-reviewed subtitles, US$30 for reviewed AI voice and US$50 for reviewed voice with timing fit and mix. The minimum order is 3 minutes."},
+    {"q": "What files do I get back to add a Spanish audio track on YouTube?", "a": "An audio track for YouTube's multi-language audio feature, SRT/VTT subtitles, and a Spanish title, description and thumbnail text. Everything arrives in a shared folder with a guide to add the track on YouTube."},
+    {"q": "Can you clone my own voice for the Spanish version of my videos?", "a": "Only with the written consent of the person whose voice it is, and only for your project. By default the Spanish voice is a licensed synthetic voice, not a copy of anyone."},
+    {"q": "Is there a discount for dubbing several videos a month into Spanish?", "a": "Yes. A monthly package of 4 or more videos gets 10% off, and you can get a free 1-minute sample of your own video before paying anything."}
+  ],
+  "/es/": [
+    {"q": "¿Cuánto cuesta doblar al español un video de YouTube de 10 minutos en inglés?", "a": "Para creadores, la voz revisada con ajuste de tiempos y mezcla a -14 LUFS cuesta US$25 por minuto terminado, es decir, US$250 por 10 minutos. Solo la voz IA revisada cuesta US$12 por minuto, y los subtítulos en español revisados por un nativo, US$5 por minuto."},
+    {"q": "¿Cuánto tarda el doblaje al español de un video de un curso de 20 minutos?", "a": "La entrega normal es de 5 días hábiles hasta 20 minutos. La urgente, en 48 horas, cuesta un 30 % más."},
+    {"q": "¿Cuánto cuesta doblar al español una demo de producto SaaS o un video de formación de empresa?", "a": "Las tarifas para empresas y SaaS por minuto terminado son US$15 por subtítulos revisados por un nativo, US$30 por voz IA revisada y US$50 por voz revisada con ajuste de tiempos y mezcla. El pedido mínimo es de 3 minutos."},
+    {"q": "¿Qué archivos recibo para añadir la pista de audio en español en YouTube?", "a": "Una pista de audio para la función multilenguaje de YouTube, subtítulos SRT/VTT, y título, descripción y texto de miniatura en español. Todo llega en una carpeta compartida con una guía para añadir la pista en YouTube."},
+    {"q": "¿Puede clonar mi propia voz para la versión en español de mis videos?", "a": "Solo con el consentimiento escrito de la persona dueña de esa voz, y solo para su proyecto. Por defecto la voz en español es una voz sintética con licencia, no la copia de nadie."},
+    {"q": "¿Hay descuento por doblar varios videos al mes al español?", "a": "Sí. El paquete mensual de 4 videos o más tiene un 10 % de descuento, y puede pedir una muestra gratis de 1 minuto de su propio video antes de pagar nada."}
+  ]
+}
