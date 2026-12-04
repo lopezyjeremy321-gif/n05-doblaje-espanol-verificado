@@ -402,5 +402,409 @@
       "q": "¿Qué archivos trae la carpeta compartida al entregar la versión en español?",
       "a": "audio-es.m4a con la pista en español, los subtítulos en SRT y VTT, un archivo de texto con el título, la descripción y el texto de miniatura en español, y aprobaciones.json, el registro de cada frase aprobada."
     }
+  ],
+  "/spanish-subtitles/": [
+    {
+      "q": "How much do English-to-Spanish subtitles cost per minute of video?",
+      "a": "US$5 per finished minute for creators and courses, and US$15 per minute for companies and SaaS, with a minimum of 3 minutes per order."
+    },
+    {
+      "q": "How much are Spanish subtitles for a 5-minute YouTube video?",
+      "a": "At the creator rate, 5 minutes cost US$25. At the company rate, US$75."
+    },
+    {
+      "q": "How much do Spanish subtitles cost for a 30-minute course lesson?",
+      "a": "US$150 at the creator rate or US$450 at the company rate, at US$5 or US$15 per finished minute."
+    },
+    {
+      "q": "What is the minimum order for Spanish subtitles?",
+      "a": "Three minutes. A 1-minute clip is billed as 3 minutes, and minutes are rounded up."
+    },
+    {
+      "q": "What subtitle file formats do I get?",
+      "a": "SRT and VTT. Both are plain text files with timings, and most video platforms accept at least one of them."
+    },
+    {
+      "q": "Which format should I upload to YouTube, SRT or VTT?",
+      "a": "YouTube accepts both. If you are not sure, upload the SRT; keep the VTT for web players and course platforms that prefer it."
+    },
+    {
+      "q": "How do I add Spanish subtitles to a video in YouTube Studio?",
+      "a": "In YouTube Studio, open the video, go to Subtitles, add Spanish as a language and upload the subtitle file with timing. The layout of YouTube Studio can change over time."
+    },
+    {
+      "q": "Can I use the Spanish subtitle files on Vimeo, Teachable or my own site?",
+      "a": "Usually yes, since SRT and VTT are standard formats. Check which one your platform asks for."
+    },
+    {
+      "q": "Who reviews the Spanish subtitles before delivery?",
+      "a": "Jeremy López, a native Spanish speaker, reviews and approves every line using your glossary."
+    },
+    {
+      "q": "Are the Spanish subtitles machine translated?",
+      "a": "AI makes the first draft. Then every line is reviewed and corrected by a native speaker before delivery."
+    },
+    {
+      "q": "Why not just use YouTube's automatic Spanish subtitles?",
+      "a": "Auto-translated subtitles often get product names, jargon and function names wrong, as the demo shows. A reviewed file fixes those and uses your glossary."
+    },
+    {
+      "q": "What kind of mistakes does a native review fix in Spanish subtitles?",
+      "a": "Wrong technical terms, names that should stay in English, literal translations that sound unnatural and lines too long to read in time. The demo shows real examples from a test video."
+    },
+    {
+      "q": "Can I send a glossary of terms for my Spanish subtitles?",
+      "a": "Yes. List product names, technical terms and words you never translate. Every correction is added so the next video is consistent."
+    },
+    {
+      "q": "Do my brand and product names stay in English in the subtitles?",
+      "a": "If your glossary says so, yes. Names you never translate are kept exactly as written."
+    },
+    {
+      "q": "Do you subtitle in Latin American or Spain Spanish?",
+      "a": "Latin American Spanish by default, which reaches most Spanish speakers in the Americas and the US. Spain Spanish on request."
+    },
+    {
+      "q": "How long does it take to get Spanish subtitles for my video?",
+      "a": "Standard delivery is 5 business days for up to 20 minutes of video. Urgent delivery in 48 hours costs 30% more."
+    },
+    {
+      "q": "Can I get Spanish subtitles in 48 hours?",
+      "a": "Yes, urgent delivery in 48 hours is available for a 30% surcharge."
+    },
+    {
+      "q": "Is there a discount for subtitling several videos a month?",
+      "a": "Yes. A monthly package of 4 videos or more gets 10% off."
+    },
+    {
+      "q": "Can I try a free sample of the Spanish subtitles first?",
+      "a": "Yes. You can get a free 1-minute sample of your own video, once per channel, before paying anything."
+    },
+    {
+      "q": "Which minute should I choose for the free Spanish sample?",
+      "a": "Your hardest one: jargon, product names or fast talking. That shows best what the review fixes."
+    },
+    {
+      "q": "What does the US$50 checkout link for subtitles cover?",
+      "a": "Spanish subtitles for one 10-minute video at the creator rate. For other lengths or company rates, ask for a quote."
+    },
+    {
+      "q": "Why do companies pay more per minute than creators for Spanish subtitles?",
+      "a": "The company and SaaS rate is US$15 per minute against US$5 for creators. Business content usually needs more terminology work and glossary care."
+    },
+    {
+      "q": "How do I pay for Spanish subtitles?",
+      "a": "Through the Creem checkout link or a payment link sent with your quote, in advance. Creem handles tax and invoices."
+    },
+    {
+      "q": "Who owns the Spanish subtitle files after I pay?",
+      "a": "You do. Once paid, the Spanish subtitles delivered belong to you."
+    },
+    {
+      "q": "Can I ask for corrections to the Spanish subtitles after delivery?",
+      "a": "Yes, at no cost within 7 days of delivery when there is a translation error or the file differs from the approved script."
+    },
+    {
+      "q": "Do I need the rights to my video to order Spanish subtitles?",
+      "a": "Yes. You confirm that you own the content or have the right to translate and publish it in Spanish."
+    },
+    {
+      "q": "What happens to my video files after the subtitles are delivered?",
+      "a": "Source and intermediate files are deleted 30 days after delivery. Unpublished content is kept confidential."
+    },
+    {
+      "q": "Can you subtitle an unpublished video or course before launch?",
+      "a": "Yes. Unpublished content is kept confidential, and you can send a private link."
+    },
+    {
+      "q": "Do you translate Spanish videos into English subtitles?",
+      "a": "No. The service is English to Spanish only, into the reviewer's native language."
+    },
+    {
+      "q": "Do you do subtitles in Portuguese or other languages?",
+      "a": "No. Only English to Spanish."
+    },
+    {
+      "q": "Are subtitles or a Spanish voice better for my YouTube channel?",
+      "a": "Subtitles are cheaper and keep your own voice; a dubbed track lets viewers listen instead of read. Many channels start with subtitles and add a voice later."
+    },
+    {
+      "q": "Can I upgrade from Spanish subtitles to a Spanish voice later?",
+      "a": "Yes. The reviewed script and glossary from the subtitles can be reused for the voice levels, which start at US$12 per minute for creators."
+    },
+    {
+      "q": "If I order the Spanish voice, do I need to buy subtitles separately?",
+      "a": "No. Subtitles come with the voice levels too; this page is for when you only want the subtitle files."
+    },
+    {
+      "q": "Can Spanish subtitles help my video reach Spanish-speaking viewers?",
+      "a": "They make it understandable for people who read Spanish. Views and rankings depend on YouTube and on your content, so no result is promised."
+    },
+    {
+      "q": "Why do subtitle lines need to be short?",
+      "a": "Viewers need time to read each line before it disappears. Long sentences are rewritten shorter instead of crowding the screen."
+    },
+    {
+      "q": "Are the Spanish subtitles timed to my original audio?",
+      "a": "Yes. The files carry timings so each line appears while the matching words are spoken."
+    },
+    {
+      "q": "What if my video has fast talking or many technical terms?",
+      "a": "That is where the review matters most. Send the glossary and choose that part for the free sample."
+    },
+    {
+      "q": "What links can I send for a subtitle order?",
+      "a": "A YouTube, Google Drive or Dropbox link, or any link where the video can be downloaded or watched."
+    },
+    {
+      "q": "Can you subtitle a podcast or audio-only file into Spanish?",
+      "a": "The service covers the client's video or audio. For audio-only content, ask which output format you need first."
+    },
+    {
+      "q": "Do you add the Spanish subtitles into the video file itself?",
+      "a": "The delivery is SRT and VTT files. Burning subtitles into the video is not listed in the offer, so ask before ordering if you need it."
+    },
+    {
+      "q": "Can I edit the Spanish subtitle file myself after delivery?",
+      "a": "Yes. SRT and VTT are plain text files you can open in any subtitle editor or text editor."
+    },
+    {
+      "q": "What is a VTT file, in simple terms?",
+      "a": "It is a web subtitle format: a text file with numbered times and the line to show. Browsers and many web players read it directly."
+    },
+    {
+      "q": "Can I see an example of a delivered Spanish subtitle file?",
+      "a": "Yes. The demo video's reviewed Spanish VTT file is linked on this page. The demo channel is fictitious."
+    },
+    {
+      "q": "Does a person or a machine decide the final wording of each subtitle?",
+      "a": "A person. AI only proposes the first draft; the native reviewer approves the final wording of every line."
+    },
+    {
+      "q": "Can I choose tú or usted in my Spanish subtitles?",
+      "a": "Tell us your preference in the order or glossary, and it is applied across the file."
+    },
+    {
+      "q": "Is there a limit to how long a video I can send for subtitles?",
+      "a": "No maximum is listed. Standard delivery of 5 business days covers up to 20 minutes; longer videos get a delivery date with the quote."
+    },
+    {
+      "q": "Can I order subtitles for a whole online course?",
+      "a": "Yes. Send the list of lessons and their minutes; 4 or more videos a month qualify for the 10% package discount."
+    },
+    {
+      "q": "What do you need from me to start the Spanish subtitles?",
+      "a": "The video link, the minutes, your glossary if you have one and the Spanish variant you prefer."
+    },
+    {
+      "q": "What time zone do you work in for subtitle orders?",
+      "a": "Jeremy López works from the Dominican Republic (UTC-4), in Spanish and English."
+    },
+    {
+      "q": "How do I ask a question about Spanish subtitles before ordering?",
+      "a": "Write to jeremy@jeiperdservices.com or book a 15-minute call from the link at the bottom of this page."
+    }
+  ],
+  "/es/subtitulos-espanol/": [
+    {
+      "q": "¿Cuánto cuestan los subtítulos de inglés a español por minuto de video?",
+      "a": "US$5 por minuto terminado para creadores y cursos, y US$15 por minuto para empresas y SaaS, con un mínimo de 3 minutos por pedido."
+    },
+    {
+      "q": "¿Cuánto cuestan los subtítulos en español de un video de YouTube de 5 minutos?",
+      "a": "Con la tarifa de creadores, 5 minutos cuestan US$25. Con la de empresas, US$75."
+    },
+    {
+      "q": "¿Cuánto cuestan los subtítulos en español de una lección de curso de 30 minutos?",
+      "a": "US$150 con la tarifa de creadores o US$450 con la de empresas, a US$5 o US$15 por minuto terminado."
+    },
+    {
+      "q": "¿Cuál es el pedido mínimo de subtítulos en español?",
+      "a": "Tres minutos. Un clip de 1 minuto se cobra como 3, y los minutos se redondean hacia arriba."
+    },
+    {
+      "q": "¿En qué formatos recibo los subtítulos?",
+      "a": "En SRT y VTT. Los dos son archivos de texto con tiempos, y la mayoría de plataformas de video acepta al menos uno."
+    },
+    {
+      "q": "¿Qué formato subo a YouTube, SRT o VTT?",
+      "a": "YouTube acepta los dos. Si duda, suba el SRT; guarde el VTT para reproductores web y plataformas de cursos que lo prefieran."
+    },
+    {
+      "q": "¿Cómo añado subtítulos en español a un video en YouTube Studio?",
+      "a": "En YouTube Studio abra el video, vaya a Subtítulos, añada el español como idioma y suba el archivo con tiempos. La interfaz de YouTube Studio puede cambiar con el tiempo."
+    },
+    {
+      "q": "¿Puedo usar los subtítulos en Vimeo, Teachable o mi propia web?",
+      "a": "Normalmente sí, porque SRT y VTT son formatos estándar. Compruebe cuál pide su plataforma."
+    },
+    {
+      "q": "¿Quién revisa los subtítulos en español antes de entregarlos?",
+      "a": "Jeremy López, hispanohablante nativo, revisa y aprueba cada frase con su glosario."
+    },
+    {
+      "q": "¿Los subtítulos en español son traducción automática?",
+      "a": "La IA hace el primer borrador. Después un nativo revisa y corrige cada frase antes de la entrega."
+    },
+    {
+      "q": "¿Por qué no usar los subtítulos automáticos en español de YouTube?",
+      "a": "Los subtítulos traducidos automáticamente suelen equivocar nombres de producto, jerga y nombres de funciones, como muestra la demo. Un archivo revisado lo corrige y usa su glosario."
+    },
+    {
+      "q": "¿Qué errores corrige la revisión nativa en unos subtítulos en español?",
+      "a": "Términos técnicos mal traducidos, nombres que deben quedarse en inglés, traducciones literales que suenan raras y frases demasiado largas para leerlas a tiempo. La demo muestra ejemplos de un video de prueba."
+    },
+    {
+      "q": "¿Puedo enviar un glosario de términos para mis subtítulos?",
+      "a": "Sí. Incluya nombres de producto, términos técnicos y palabras que nunca se traducen. Cada corrección se añade para que el siguiente video sea coherente."
+    },
+    {
+      "q": "¿Los nombres de mi marca y mis productos se quedan en inglés en los subtítulos?",
+      "a": "Si su glosario lo indica, sí. Los nombres que nunca se traducen se mantienen tal cual."
+    },
+    {
+      "q": "¿Subtitula en español latino o de España?",
+      "a": "En español latino por defecto, que llega a la mayoría de hispanohablantes de América y EE. UU. De España si lo pide."
+    },
+    {
+      "q": "¿Cuánto tardan los subtítulos en español de mi video?",
+      "a": "La entrega normal es en 5 días hábiles hasta 20 minutos de video. La urgente, en 48 horas, cuesta un 30 % más."
+    },
+    {
+      "q": "¿Puedo tener subtítulos en español en 48 horas?",
+      "a": "Sí, la entrega urgente en 48 horas tiene un recargo del 30 %."
+    },
+    {
+      "q": "¿Hay descuento por subtitular varios videos al mes?",
+      "a": "Sí. Un paquete mensual de 4 videos o más tiene un 10 % de descuento."
+    },
+    {
+      "q": "¿Puedo probar antes una muestra gratis de los subtítulos?",
+      "a": "Sí. Puede pedir una muestra gratis de 1 minuto de su propio video, una por canal, antes de pagar nada."
+    },
+    {
+      "q": "¿Qué minuto elijo para la muestra gratis en español?",
+      "a": "El más difícil: jerga, nombres de producto o habla rápida. Así se ve mejor lo que corrige la revisión."
+    },
+    {
+      "q": "¿Qué cubre el enlace de pago de US$50 de los subtítulos?",
+      "a": "Los subtítulos en español de un video de 10 minutos con la tarifa de creadores. Para otras duraciones o la tarifa de empresas, pida presupuesto."
+    },
+    {
+      "q": "¿Por qué las empresas pagan más por minuto que los creadores?",
+      "a": "La tarifa de empresas y SaaS es de US$15 por minuto frente a US$5 para creadores. El contenido de empresa suele necesitar más trabajo de terminología y glosario."
+    },
+    {
+      "q": "¿Cómo pago los subtítulos en español?",
+      "a": "Con el enlace de pago de Creem o con el enlace que va con su presupuesto, por adelantado. Creem se ocupa de impuestos y facturas."
+    },
+    {
+      "q": "¿De quién son los archivos de subtítulos después de pagar?",
+      "a": "Suyos. Una vez pagados, los subtítulos en español entregados le pertenecen."
+    },
+    {
+      "q": "¿Puedo pedir correcciones de los subtítulos después de la entrega?",
+      "a": "Sí, sin costo en los 7 días siguientes a la entrega si hay un error de traducción o el archivo no coincide con el guion aprobado."
+    },
+    {
+      "q": "¿Necesito derechos sobre mi video para pedir subtítulos?",
+      "a": "Sí. Usted confirma que el contenido es suyo o que tiene derecho a traducirlo y publicarlo en español."
+    },
+    {
+      "q": "¿Qué pasa con mis archivos de video después de entregar los subtítulos?",
+      "a": "Los archivos originales e intermedios se borran 30 días después de la entrega. El contenido no publicado se mantiene confidencial."
+    },
+    {
+      "q": "¿Puede subtitular un video o curso sin publicar antes del lanzamiento?",
+      "a": "Sí. El contenido no publicado es confidencial y puede enviar un enlace privado."
+    },
+    {
+      "q": "¿Traduce videos en español a subtítulos en inglés?",
+      "a": "No. El servicio es solo de inglés a español, la lengua materna del revisor."
+    },
+    {
+      "q": "¿Hace subtítulos en portugués u otros idiomas?",
+      "a": "No. Solo de inglés a español."
+    },
+    {
+      "q": "¿Qué conviene más a mi canal de YouTube, subtítulos o voz en español?",
+      "a": "Los subtítulos son más baratos y conservan su voz; una pista doblada deja escuchar en vez de leer. Muchos canales empiezan con subtítulos y añaden la voz después."
+    },
+    {
+      "q": "¿Puedo pasar de subtítulos a voz en español más adelante?",
+      "a": "Sí. El guion revisado y el glosario de los subtítulos se reutilizan para los niveles con voz, que empiezan en US$12 por minuto para creadores."
+    },
+    {
+      "q": "Si pido la voz en español, ¿tengo que comprar los subtítulos aparte?",
+      "a": "No. Los niveles con voz también traen subtítulos; esta página es para cuando solo quiere los archivos de subtítulos."
+    },
+    {
+      "q": "¿Los subtítulos en español ayudan a llegar al público hispanohablante?",
+      "a": "Hacen el video comprensible para quien lee español. Las vistas y el posicionamiento dependen de YouTube y de su contenido, así que no se promete ningún resultado."
+    },
+    {
+      "q": "¿Por qué las líneas de subtítulos tienen que ser cortas?",
+      "a": "El espectador necesita tiempo para leer cada línea antes de que desaparezca. Las frases largas se reescriben más cortas en vez de llenar la pantalla."
+    },
+    {
+      "q": "¿Los subtítulos en español van sincronizados con mi audio original?",
+      "a": "Sí. Los archivos llevan tiempos para que cada línea aparezca mientras se dicen las palabras correspondientes."
+    },
+    {
+      "q": "¿Y si mi video tiene habla rápida o muchos términos técnicos?",
+      "a": "Ahí es donde más importa la revisión. Envíe el glosario y elija esa parte para la muestra gratis."
+    },
+    {
+      "q": "¿Qué enlaces puedo enviar para un pedido de subtítulos?",
+      "a": "Un enlace de YouTube, Google Drive o Dropbox, o cualquier enlace donde se pueda ver o descargar el video."
+    },
+    {
+      "q": "¿Puede subtitular al español un pódcast o un archivo solo de audio?",
+      "a": "El servicio cubre video o audio del cliente. Para contenido solo de audio, pregunte antes qué formato de salida necesita."
+    },
+    {
+      "q": "¿Incrusta los subtítulos en español dentro del archivo de video?",
+      "a": "La entrega son archivos SRT y VTT. Incrustarlos en el video no figura en la oferta, así que pregunte antes de pedir si lo necesita."
+    },
+    {
+      "q": "¿Puedo editar yo el archivo de subtítulos después de recibirlo?",
+      "a": "Sí. SRT y VTT son archivos de texto que se abren en cualquier editor de subtítulos o de texto."
+    },
+    {
+      "q": "¿Qué es un archivo VTT, en palabras sencillas?",
+      "a": "Es un formato de subtítulos para la web: un archivo de texto con los tiempos y la línea que se muestra. Los navegadores y muchos reproductores web lo leen directamente."
+    },
+    {
+      "q": "¿Puedo ver un ejemplo de archivo de subtítulos en español entregado?",
+      "a": "Sí. En esta página está enlazado el VTT revisado en español del video demo. El canal de la demo es ficticio."
+    },
+    {
+      "q": "¿Quién decide la redacción final de cada subtítulo, una persona o una máquina?",
+      "a": "Una persona. La IA solo propone el primer borrador; el revisor nativo aprueba la redacción final de cada línea."
+    },
+    {
+      "q": "¿Puedo elegir tú o usted en mis subtítulos en español?",
+      "a": "Indique su preferencia en el pedido o en el glosario y se aplica en todo el archivo."
+    },
+    {
+      "q": "¿Hay un límite de duración para el video que envío a subtitular?",
+      "a": "No hay un máximo indicado. La entrega normal de 5 días hábiles cubre hasta 20 minutos; los videos más largos reciben una fecha con el presupuesto."
+    },
+    {
+      "q": "¿Puedo pedir subtítulos para un curso online completo?",
+      "a": "Sí. Envíe la lista de lecciones y sus minutos; con 4 videos o más al mes se aplica el 10 % de descuento por paquete."
+    },
+    {
+      "q": "¿Qué necesita de mí para empezar los subtítulos en español?",
+      "a": "El enlace del video, los minutos, su glosario si lo tiene y la variante de español que prefiere."
+    },
+    {
+      "q": "¿En qué zona horaria trabaja con los pedidos de subtítulos?",
+      "a": "Jeremy López trabaja desde República Dominicana (UTC-4), en español e inglés."
+    },
+    {
+      "q": "¿Cómo hago una pregunta sobre los subtítulos antes de pedirlos?",
+      "a": "Escriba a jeremy@jeiperdservices.com o reserve una llamada de 15 minutos con el enlace del pie de esta página."
+    }
   ]
 }

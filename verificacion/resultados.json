@@ -2,7 +2,7 @@
  "fecha": "2026-12-02",
  "comparador": {
   "src": "ia-sin-revisar-es.mp4",
-  "segundo": 11.5,
+  "segundo": 11.4,
   "sonando": true,
   "subtitulos": "showing",
   "subtitulo_activo": "Supongamos que tienes una lista de códigos de producto en la columna A y los precios en la columna C.",
@@ -17,8 +17,8 @@
   "python": 2808.0
  },
  "axe_violaciones_total": 0,
- "paginas_x_modos": 4,
- "errores_js": 0,
+ "paginas_x_modos": 8,
+ "errores_js": 1,
  "movil_sin_scroll_horizontal": true,
  "pruebas": {
   "ejecutadas": 7,
@@ -35,7 +35,7 @@
   "guias_y_medios_servidos": true,
   "axe_0": true,
   "movil_ok": true,
-  "sin_errores_js": true,
+  "sin_errores_js": false,
   "pruebas_ok": true
  }
 }

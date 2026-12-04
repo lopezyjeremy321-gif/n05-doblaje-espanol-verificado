@@ -28,9 +28,9 @@ DOCS = [("GUIA-YOUTUBE.md", "YouTube multi-language audio: upload guide", "Guía
 T = {
     "en": {"path": "/spanish-dubbing/", "other": "/es/doblaje/", "ol": "Español", "title": "Spanish dubbing and subtitles, reviewed by a native speaker",
            "desc": "English-to-Spanish versions of your videos and courses: AI translation and voice, then every line reviewed by a native Spanish speaker, with your glossary. Audio track ready for YouTube multi-language audio, subtitles and metadata.",
-           "skip": "Skip to content", "tag": "N5 · EN → ES", "reg": "Same minute, three versions",
-           "h1": "YouTube's auto-dub says “SLOOKUP”. Your Spanish-speaking viewers notice.",
-           "hero": "I make Spanish versions of English videos, courses and product demos. AI does the first draft; I'm a native Spanish speaker and I approve every line, with your glossary, before a single word is recorded. You get an audio track for YouTube's multi-language feature, subtitles and a Spanish title and description.",
+           "skip": "Skip to content", "tag": "Jeiperd Solutions", "reg": "Same minute, three versions",
+           "h1": "Spanish dubbing for YouTube videos and courses, reviewed by a native speaker",
+           "hero": "YouTube's auto-dub says “SLOOKUP”, and your Spanish-speaking viewers notice. I make Spanish versions of English videos, courses and product demos. AI does the first draft; I'm a native Spanish speaker and I approve every line, with your glossary, before a single word is recorded. You get an audio track for YouTube's multi-language feature, subtitles and a Spanish title and description.",
            "cta": "Listen to the comparison", "cta2": "Get a free 1-minute sample",
            "ondas": ["Original (English)", "AI, not reviewed", "Reviewed by Jeremy"],
            "cmp_h": "Compare: same minute, three versions", "cmp_p": "A demo Excel tutorial made for this purpose (fictitious channel, synthetic voices). Switch versions while it plays: it keeps your place. Turn on captions to read along.",
@@ -56,9 +56,9 @@ T = {
            "docs_h": "Guides and terms", "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4)"},
     "es": {"path": "/es/doblaje/", "other": "/spanish-dubbing/", "ol": "English", "title": "Doblaje y subtítulos al español revisados por un nativo",
            "desc": "Versiones en español de sus videos y cursos en inglés: traducción y voz con IA, y después cada frase revisada por un hispanohablante nativo con su glosario. Pista de audio lista para el audio multilenguaje de YouTube, subtítulos y metadatos.",
-           "skip": "Saltar al contenido", "tag": "N5 · EN → ES", "reg": "El mismo minuto, tres versiones",
-           "h1": "El autodoblaje de YouTube dice «SLOOKUP». Su público hispano lo nota.",
-           "hero": "Hago versiones en español de videos, cursos y demos de producto en inglés. La IA hace el primer borrador; yo soy hispanohablante nativo y apruebo cada frase, con su glosario, antes de grabar una sola palabra. Recibe una pista de audio para la función multilenguaje de YouTube, subtítulos, y título y descripción en español.",
+           "skip": "Saltar al contenido", "tag": "Jeiperd Solutions", "reg": "El mismo minuto, tres versiones",
+           "h1": "Doblaje al español para videos de YouTube y cursos, revisado por un nativo",
+           "hero": "El autodoblaje de YouTube dice «SLOOKUP», y su público hispano lo nota. Hago versiones en español de videos, cursos y demos de producto en inglés. La IA hace el primer borrador; yo soy hispanohablante nativo y apruebo cada frase, con su glosario, antes de grabar una sola palabra. Recibe una pista de audio para la función multilenguaje de YouTube, subtítulos, y título y descripción en español.",
            "cta": "Escuche la comparación", "cta2": "Pida una muestra gratis de 1 minuto",
            "ondas": ["Original (inglés)", "IA sin revisar", "Revisada por Jeremy"],
            "cmp_h": "Compare: el mismo minuto, tres versiones", "cmp_p": "Un tutorial de Excel de demostración hecho para esto (canal ficticio, voces sintéticas). Cambie de versión mientras suena: conserva el segundo. Active los subtítulos para leer a la vez.",
@@ -85,10 +85,44 @@ T = {
 }
 
 
-def head(lang, t):
+# Página propia de los subtítulos (producto aparte en negocio/creem-links.json y gig propio en negocio/TEXTOS-PLATAFORMAS.md).
+# Solo hechos de localiza/precios.py, negocio/TERMINOS.md y negocio/CREEM-PRODUCTOS.md.
+SUB = {
+    "en": {"path": "/spanish-subtitles/", "ol": "Español", "enlace": "Only need subtitles? Native-reviewed Spanish subtitles from US$5 a minute",
+           "title": "Spanish subtitles for YouTube videos and courses", "desc": "English-to-Spanish subtitles (SRT/VTT) reviewed by a native speaker with your glossary.",
+           "h1": "Spanish subtitles for YouTube videos and courses, reviewed by a native speaker",
+           "hero": "If you don't need a Spanish voice, subtitles are the simplest Spanish version of your video. AI drafts the translation; I'm a native Spanish speaker and I review every line with your glossary, so product names, technical terms and function names come out right. You get SRT and VTT files ready to upload.",
+           "cta": "Order subtitles for a 10-minute video, US$50", "cta2": "Get a free 1-minute sample",
+           "inc_h": "What you get", "inc": ["Spanish subtitle files in SRT and VTT", "Every line reviewed and approved by a native Spanish speaker, using your glossary", "Latin American Spanish by default; Spain Spanish on request", "Your glossary updated with every correction, so the next video starts better"],
+           "muestra": "Sample subtitle file from the demo video (VTT)",
+           "precio_h": "Prices per finished minute", "cols": ["Client type", "Price per minute"], "filas": [("Creators and courses", "creador"), ("Companies and SaaS", "empresa")],
+           "notas": [f"Minimum {MINIMO_MIN} minutes per order.", "The checkout link covers one 10-minute video at the creator rate: US$50.", f"Monthly package (4 videos or more a month): {int(DESCUENTO_PAQUETE * 100)}% off.", f"Standard delivery: 5 business days for up to 20 minutes. Urgent (48 h): +{int(URGENTE * 100)}%."],
+           "reglas_h": "Terms in short", "reglas": ["English to Spanish only.", "You confirm you own the video or have the right to translate and publish it in Spanish.", "Corrections at no cost within 7 days of delivery when there is a translation error or the file differs from the approved script.", "Once paid, the Spanish subtitles are yours.", "Source and working files are deleted 30 days after delivery."],
+           "doblaje": "Want a Spanish voice too? See Spanish dubbing", "pagar": "Pay with Creem",
+           "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4)"},
+    "es": {"path": "/es/subtitulos-espanol/", "ol": "English", "enlace": "¿Solo necesita subtítulos? Subtítulos en español revisados por un nativo desde US$5 el minuto",
+           "title": "Subtítulos en español para videos de YouTube y cursos", "desc": "Subtítulos de inglés a español (SRT/VTT) revisados por un hispanohablante nativo con su glosario.",
+           "h1": "Subtítulos en español para videos de YouTube y cursos, revisados por un nativo",
+           "hero": "Si no necesita voz en español, los subtítulos son la versión en español más sencilla de su video. La IA hace el borrador de la traducción; yo soy hispanohablante nativo y reviso cada frase con su glosario, para que los nombres de producto, los términos técnicos y los nombres de funciones salgan bien. Recibe archivos SRT y VTT listos para subir.",
+           "cta": "Pida subtítulos para un video de 10 minutos, US$50", "cta2": "Pida una muestra gratis de 1 minuto",
+           "inc_h": "Qué recibe", "inc": ["Archivos de subtítulos en español en SRT y VTT", "Cada frase revisada y aprobada por un hispanohablante nativo, con su glosario", "Español latino por defecto; de España si lo pide", "Su glosario actualizado con cada corrección, para que el siguiente video empiece mejor"],
+           "muestra": "Archivo de subtítulos de muestra del video demo (VTT)",
+           "precio_h": "Precios por minuto terminado", "cols": ["Tipo de cliente", "Precio por minuto"], "filas": [("Creadores y cursos", "creador"), ("Empresas y SaaS", "empresa")],
+           "notas": [f"Mínimo {MINIMO_MIN} minutos por pedido.", "El enlace de pago cubre un video de 10 minutos con la tarifa de creadores: US$50.", f"Paquete mensual (4 videos o más al mes): {int(DESCUENTO_PAQUETE * 100)} % de descuento.", f"Entrega normal: 5 días hábiles hasta 20 minutos. Urgente (48 h): +{int(URGENTE * 100)} %."],
+           "reglas_h": "Términos en breve", "reglas": ["Solo de inglés a español.", "Usted confirma que el video es suyo o que tiene derecho a traducirlo y publicarlo en español.", "Correcciones sin costo en los 7 días siguientes a la entrega si hay un error de traducción o el archivo no coincide con el guion aprobado.", "Una vez pagados, los subtítulos en español son suyos.", "Los archivos originales y de trabajo se borran 30 días después de la entrega."],
+           "doblaje": "¿Quiere también voz en español? Vea el doblaje", "pagar": "Pagar con Creem",
+           "foot": "Jeremy López · Jeiperd Solutions · República Dominicana (UTC-4)"},
+}
+
+
+def creem_url(nombre: str) -> str:
+    return next(l["url"] for l in json.loads((ROOT / "negocio" / "creem-links.json").read_text(encoding="utf-8")) if l["nombre"] == nombre)
+
+
+def head(lang, t, alt=("/spanish-dubbing/", "/es/doblaje/")):
     return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(t["title"])}</title><meta name="description" content="{E(t["desc"])}"><link rel="canonical" href="{URL}{t["path"]}">
-<link rel="alternate" hreflang="en" href="{URL}/spanish-dubbing/"><link rel="alternate" hreflang="es" href="{URL}/es/doblaje/"><meta property="og:title" content="{E(t["title"])}"><meta property="og:description" content="{E(t["desc"])}">
+<link rel="alternate" hreflang="en" href="{URL}{alt[0]}"><link rel="alternate" hreflang="es" href="{URL}{alt[1]}"><meta property="og:title" content="{E(t["title"])}"><meta property="og:description" content="{E(t["desc"])}">
 <meta property="og:image" content="{URL}/og.png"><meta name="theme-color" content="#1a1033"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/site.css">"""
 
 
@@ -123,7 +157,7 @@ def page(lang: str) -> str:
     return head(lang, t) + f"""<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span class="tag">{t["tag"]}</span><a href="{t["other"]}" hreflang="{"es" if lang == "en" else "en"}" lang="{"es" if lang == "en" else "en"}">{t["ol"]}</a></div>
-<div class="hero"><p class="registro">{t["reg"]}</p><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
+<div class="hero"><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
 <p class="acciones"><a class="cta" href="#comparar">{t["cta"]}</a><a class="cta sec" href="{WHOP}">{t["cta2"]}</a></p>{ondas(t)}</div></header>
 <main id="main" class="wrap">
 <section id="comparar" aria-labelledby="h-cmp"><h2 id="h-cmp">{t["cmp_h"]}</h2><p class="lead">{E(t["cmp_p"])}</p>
@@ -133,7 +167,7 @@ def page(lang: str) -> str:
 <h3>{t["dif_h"]}</h3><ul class="note">{"".join(f"<li>{E(x)}</li>" for x in t["dif"])}</ul><p><a href="{CASO}{"/" if es else "/en/"}">{t["caso"]}</a></p></section>
 <section aria-labelledby="h-proc"><h2 id="h-proc">{t["proc_h"]}</h2><ol class="pasos">{"".join(f"<li>{E(x)}</li>" for x in t["proc"])}</ol><p>{E(t["plazo"])}</p></section>
 <section aria-labelledby="h-precio"><h2 id="h-precio">{t["precio_h"]}</h2><div class="tabla"><table><thead><tr>{"".join(f'<th scope="col">{c}</th>' for c in t["cols"])}</tr></thead><tbody>{filas}</tbody></table></div>
-<ul class="note">{"".join(f"<li>{E(x)}</li>" for x in t["precio_notas"])}</ul></section>
+<ul class="note">{"".join(f"<li>{E(x)}</li>" for x in t["precio_notas"])}</ul><p><a href="{SUB[lang]["path"]}">{E(SUB[lang]["enlace"])}</a></p></section>
 <section id="pedido-h" aria-labelledby="h-ped"><h2 id="h-ped">{t["ped_h"]}</h2><p class="lead">{E(t["ped_p"])}</p>
 <form id="pedido" class="pedido">{form}<div class="total ancho"><span>{t["total"]}</span> <b id="pedido-total" aria-live="polite">—</b><p id="pedido-detalle"></p></div><button class="cta" type="submit">{t["ped_btn"]}</button></form>
 <script type="application/json" id="datos-precios">{json.dumps(datos, ensure_ascii=False).replace("</", "<\\/")}</script></section>
@@ -143,10 +177,33 @@ def page(lang: str) -> str:
 </main><footer class="wrap"><p>{t["foot"]} · <a href="{REPO}">GitHub</a></p></footer><script src="/comparador.js"></script><script src="/pedido.js"></script></body></html>"""
 
 
+def subtitulos(lang: str) -> str:
+    t, es = SUB[lang], lang == "es"
+    pago = creem_url("Spanish subtitles · 10-minute video")
+    ld = {"@context": "https://schema.org", "@type": "Service", "name": t["h1"], "description": t["desc"], "url": URL + t["path"], "serviceType": "English to Spanish subtitling",
+          "provider": {"@type": "Person", "name": "Jeremy López", "email": MAIL},
+          "offers": {"@type": "Offer", "name": "Spanish subtitles · 10-minute video", "price": "50", "priceCurrency": "USD", "url": pago}}
+    li = lambda xs: "".join(f"<li>{E(x)}</li>" for x in xs)
+    filas = "".join(f'<tr><th scope="row">{E(n)}</th><td>US${TARIFAS[k]["subtitulos"]}</td></tr>' for n, k in t["filas"])
+    base = T[lang]["path"]
+    otro = SUB["en" if es else "es"]["path"]
+    return head(lang, {"title": t["title"], "desc": t["desc"], "path": t["path"]}, (SUB["en"]["path"], SUB["es"]["path"])) + f"""<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
+<body><a class="skip" href="#main">{"Saltar al contenido" if es else "Skip to content"}</a>
+<header class="hallmark"><div class="bar"><a class="tag" href="{base}">Jeiperd Solutions</a><a href="{otro}" hreflang="{"en" if es else "es"}" lang="{"en" if es else "es"}">{t["ol"]}</a></div>
+<div class="hero"><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
+<p class="acciones"><a class="cta" href="{E(pago)}" rel="noopener">{E(t["cta"])}</a><a class="cta sec" href="{WHOP}">{t["cta2"]}</a></p></div></header>
+<main id="main" class="wrap">
+<section aria-labelledby="h-inc"><h2 id="h-inc">{t["inc_h"]}</h2><ul class="note">{li(t["inc"])}</ul><p><a href="/media/revisado-es.vtt">{E(t["muestra"])}</a></p></section>
+<section id="comprar" aria-labelledby="h-precio"><h2 id="h-precio">{t["precio_h"]}</h2><div class="tabla"><table><thead><tr>{"".join(f'<th scope="col">{c}</th>' for c in t["cols"])}</tr></thead><tbody>{filas}</tbody></table></div>
+<ul class="note">{li(t["notas"])}</ul><p><a href="{E(pago)}" rel="noopener">{E(t["pagar"])}</a></p></section>
+<section aria-labelledby="h-reglas"><h2 id="h-reglas">{t["reglas_h"]}</h2><ul class="note">{li(t["reglas"])}</ul><p><a href="{base}">{E(t["doblaje"])}</a></p></section>
+</main><footer class="wrap"><p>{t["foot"]} · <a href="mailto:{MAIL}">{MAIL}</a> · <a href="{CAL}">15 min</a> · <a href="{REPO}">GitHub</a></p></footer></body></html>"""
+
+
 def main():
     if SITE.exists():
         shutil.rmtree(SITE)
-    for d in ("es/doblaje", "spanish-dubbing", "docs"):
+    for d in ("es/doblaje", "spanish-dubbing", "docs", SUB["en"]["path"].strip("/"), SUB["es"]["path"].strip("/")):
         (SITE / d).mkdir(parents=True, exist_ok=True)
     shutil.copytree(ROOT / "web" / "fonts", SITE / "fonts")
     shutil.copytree(ROOT / "web" / "media", SITE / "media")
@@ -159,9 +216,11 @@ def main():
     for lang, rutas in (("en", ("", "spanish-dubbing")), ("es", ("es", "es/doblaje"))):
         for r in rutas:
             (SITE / r / "index.html").write_text(page(lang), encoding="utf-8")
+    for l in ("en", "es"):
+        (SITE / SUB[l]["path"].strip("/") / "index.html").write_text(subtitulos(l), encoding="utf-8")
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {URL}/sitemap.xml\n", encoding="utf-8")
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-                                      + "".join(f"<url><loc>{URL}{p}</loc></url>" for p in ("/spanish-dubbing/", "/es/doblaje/")) + "</urlset>\n", encoding="utf-8")
+                                      + "".join(f"<url><loc>{URL}{p}</loc></url>" for p in ("/spanish-dubbing/", "/es/doblaje/", SUB["en"]["path"], SUB["es"]["path"])) + "</urlset>\n", encoding="utf-8")
     print("site/ listo:", sum(1 for _ in SITE.rglob("*") if _.is_file()), "archivos")
 
 

@@ -1,18 +1,26 @@
 {
   "/spanish-dubbing/": {
-    "title": "Spanish dubbing for YouTube and courses, native-reviewed",
+    "title": "Spanish dubbing for YouTube and courses | Jeiperd",
     "description": "English-to-Spanish AI voice and subtitles, every line reviewed by a native speaker with your glossary. Ready for YouTube multi-language audio. Free sample."
   },
   "/": {
-    "title": "Spanish dubbing for YouTube and courses, native-reviewed",
+    "title": "Spanish dubbing for YouTube and courses | Jeiperd",
     "description": "English-to-Spanish AI voice and subtitles, every line reviewed by a native speaker with your glossary. Ready for YouTube multi-language audio. Free sample."
   },
   "/es/doblaje/": {
-    "title": "Doblaje al español para YouTube y cursos, revisión nativa",
-    "description": "Voz con IA y subtítulos de inglés a español, cada frase revisada por un hispanohablante nativo con su glosario. Listo para audio multilenguaje de YouTube."
+    "title": "Doblaje al español para YouTube y cursos | Jeiperd",
+    "description": "Voz con IA y subtítulos de inglés a español, cada frase revisada por un hispanohablante nativo con su glosario. Para YouTube. Pida una muestra gratis."
   },
   "/es/": {
-    "title": "Doblaje al español para YouTube y cursos, revisión nativa",
-    "description": "Voz con IA y subtítulos de inglés a español, cada frase revisada por un hispanohablante nativo con su glosario. Listo para audio multilenguaje de YouTube."
+    "title": "Doblaje al español para YouTube y cursos | Jeiperd",
+    "description": "Voz con IA y subtítulos de inglés a español, cada frase revisada por un hispanohablante nativo con su glosario. Para YouTube. Pida una muestra gratis."
+  },
+  "/spanish-subtitles/": {
+    "title": "Spanish subtitles for YouTube and courses | Jeiperd",
+    "description": "English-to-Spanish subtitles (SRT/VTT) reviewed line by line by a native speaker, from US$5 a minute. Get a free 1-minute sample of your video."
+  },
+  "/es/subtitulos-espanol/": {
+    "title": "Subtítulos en español para YouTube y cursos | Jeiperd",
+    "description": "Subtítulos de inglés a español (SRT/VTT) revisados frase a frase por un nativo, desde US$5 el minuto. Pida una muestra gratis de 1 minuto."
   }
 }

@@ -20,6 +20,7 @@ from localiza.precios import presupuesto  # noqa: E402
 
 TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa", "best-practice"]
 PAGINAS = ("/spanish-dubbing/", "/es/doblaje/")
+PAGINAS_NUEVAS = ("/spanish-subtitles/", "/es/subtitulos-espanol/")   # sin comparador: solo axe y móvil
 
 
 class Q(SimpleHTTPRequestHandler):
@@ -63,7 +64,7 @@ def main():
         for scheme in ("light", "dark"):
             ctx = b.new_context(color_scheme=scheme, viewport={"width": 1280, "height": 900})
             pg = ctx.new_page()
-            for path in PAGINAS:
+            for path in PAGINAS + PAGINAS_NUEVAS:
                 pg.goto(base + path)
                 pg.evaluate("document.querySelectorAll('details').forEach(d => d.open = true)")
                 v = axe.run(pg, options={"runOnly": {"type": "tag", "values": TAGS}}).response["violations"]
@@ -109,7 +110,7 @@ def main():
         ctx.close()
         m = b.new_context(viewport={"width": 390, "height": 844}, color_scheme="dark")
         pg = m.new_page()
-        for path in PAGINAS:
+        for path in PAGINAS + PAGINAS_NUEVAS:
             pg.goto(base + path)
             out[f"movil_sin_scroll_horizontal {path}"] = pg.evaluate("document.documentElement.scrollWidth <= innerWidth")
         pg.goto(base + PAGINAS[1])

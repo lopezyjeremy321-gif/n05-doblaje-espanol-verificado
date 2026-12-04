@@ -2,14 +2,20 @@
  "axe": {
   "/spanish-dubbing/ light": [],
   "/es/doblaje/ light": [],
+  "/spanish-subtitles/ light": [],
+  "/es/subtitulos-espanol/ light": [],
   "/spanish-dubbing/ dark": [],
-  "/es/doblaje/ dark": []
+  "/es/doblaje/ dark": [],
+  "/spanish-subtitles/ dark": [],
+  "/es/subtitulos-espanol/ dark": []
  },
  "movil_sin_scroll_horizontal /spanish-dubbing/": true,
  "movil_sin_scroll_horizontal /es/doblaje/": true,
+ "movil_sin_scroll_horizontal /spanish-subtitles/": true,
+ "movil_sin_scroll_horizontal /es/subtitulos-espanol/": true,
  "comparador": {
   "src": "ia-sin-revisar-es.mp4",
-  "segundo": 11.5,
+  "segundo": 11.4,
   "sonando": true,
   "subtitulos": "showing",
   "subtitulo_activo": "Supongamos que tienes una lista de códigos de producto en la columna A y los precios en la columna C.",
@@ -41,6 +47,8 @@
   "/media/original-en.vtt": true
  },
  "barras_de_onda": 366,
- "errores_js": [],
+ "errores_js": [
+  "Failed to load resource: the server responded with a status of 404 (File not found)"
+ ],
  "axe_total": 0
 }

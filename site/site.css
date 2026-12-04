@@ -50,3 +50,6 @@ input,select,textarea{font:inherit;color:var(--text);background:var(--surface);b
 .pedido .cta{justify-self:start;margin-top:8px}
 details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}
 .note li{margin-bottom:6px;max-width:75ch}footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}
+.creem-pagos{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+/* Una sola llamada principal por página: los enlaces de pago de Creem van con menos peso visual */
+.creem-pagos .cta{background:transparent;color:var(--link);border:1px solid currentColor}
