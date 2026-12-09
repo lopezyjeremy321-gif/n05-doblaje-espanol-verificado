@@ -1,5 +1,8 @@
 # N5 · Doblaje y subtítulos EN→ES revisados por un nativo
 
+> **¿Lo quieres hecho en tu negocio?** Este repositorio es la demo de un servicio de Jeiperd Solutions:
+> [Todos los servicios](https://jeiperd-servicios.vercel.app/es/todos-los-servicios/) · [English](https://jeiperd-servicios.vercel.app/all-services/)
+
 Negocio de versiones en español para creadores, cursos y SaaS: la IA hace el borrador y Jeremy, hispanohablante nativo, aprueba cada frase con el glosario del cliente antes de grabar. Entrega pista de audio para el audio multilenguaje de YouTube (-14 LUFS), subtítulos y metadatos en español. **Solo de inglés a español.**
 
 Página: https://n05-doblaje-espanol-verificado.vercel.app/es/doblaje/ · English: https://n05-doblaje-espanol-verificado.vercel.app/spanish-dubbing/
