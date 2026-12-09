@@ -16,7 +16,7 @@
 > Hi {{nombre}}, your channel already has YouTube's Spanish auto-dub on “{{video}}”. At {{minuto}}, it says “{{error_ia}}” — a Spanish speaker would expect “{{correcto}}”.
 > I'm a native Spanish speaker and I make reviewed Spanish versions: AI draft, then every line checked against your glossary before recording. I did that minute so you can hear the difference (private link, not published anywhere): {{enlace_muestra}}
 > If it's useful, I do it per video or as a monthly package. If not, reply "no" and I won't write again.
-> — Jeremy López · Jeiperd Solutions · [postal address] · Santo Domingo, DR
+> — Jeremy López · Jeiperd Solutions · Calle María Teresa Mirabal, Santo Domingo Este 11802, República Dominicana · Santo Domingo, DR
 
 ## Academias y SaaS
 **Asunto:** Spanish versions of your {{producto}} tutorials
